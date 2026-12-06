@@ -1,0 +1,7 @@
+/target/
+/upstream/
+/_scratch/
+/dist/
+.env
+.env.*
+!.env.example
